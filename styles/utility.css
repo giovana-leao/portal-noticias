@@ -7,6 +7,7 @@
 .py-sm {
   padding-block: var(--py-sm);
 }
+
 .px-base {
   padding-inline: var(--px-base);
 }
@@ -32,7 +33,7 @@
 }
 
 /* DESKTOP (A partir de 768px) */
-@media (min-width: 768px) {
+@media (min-width: 80em) {
   .mobile-only {
     display: none;   /* Esconde os 3 pontos */
   }
@@ -79,8 +80,8 @@
   width: 6.25rem;
   height: 1.25rem;
   display: block;
-  
 }
+
 
 @media (width >= 80em) {
   .container {

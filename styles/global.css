@@ -30,6 +30,7 @@
   --fs-lg: 1.5rem;
 
   --py-fig: 1rem;
+  --py-fig-sm: .75rem;
   --py-base: 1rem;
   --py-lg: 2.5rem;
   --py-md: 1.25rem;
@@ -51,18 +52,19 @@ a:hover {
   color: var(--brand-color-light);
 }
 h1, h2, h3 {
-  font: inherit;
+  
   font-weight: var(--fw-bold);
 }
 
 h1 {
   line-height: 1.35;
-  font-weight: var(--fw-bold);
   font-size: var(--fs-lg);
   margin-top: .5rem;
 }
-h2, h3 {
+h2 {
   line-height: 1.4;
+  font-size: var(--fs-sm);
+  margin-top: .5rem;
 }
 
 p {

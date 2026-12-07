@@ -1,9 +1,15 @@
 #featured {
   img{
-    height: 26rem;
+    height: 100%;
     object-fit: cover;
   }
-  
+  .card img {
+    height: 26rem;
+  }
+  div .card img {
+    height: 12.5rem;
+    width: 20.5rem;
+  }
   .card {
     border-radius: .25rem;
     overflow: hidden;
@@ -18,11 +24,15 @@
       #020617 100%
       )
     }
-
+    
     figcaption {
       position: absolute;
       bottom: 0;
       padding: var(--py-fig);
+
+      &:has(.card-2) {
+        padding: var(--py-fig-sm);
+      }
     
     }
   }
