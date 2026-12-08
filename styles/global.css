@@ -51,7 +51,7 @@ a {
 a:hover {
   color: var(--brand-color-light);
 }
-h1, h2, h3 {
+h1, h2 {
   
   font-weight: var(--fw-bold);
 }
@@ -67,9 +67,16 @@ h2 {
   margin-top: .5rem;
 }
 
+h3, strong {
+  line-height: 1.45;
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-md);
+}
+
 p {
-  line-height: 1.6;
-  font-weight: var(--fw-base);
+  line-height: 1.4;
+  font-weight: var(--fw-bold);
+  font-size: var(--fs-base);
 }
 
 img {
