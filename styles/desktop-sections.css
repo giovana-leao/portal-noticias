@@ -9,3 +9,14 @@
     grid-template-columns: 1fr 1fr;
   }
 }
+
+#weekly {
+
+  > div {
+    grid-template-columns: repeat(4, 1fr);
+  }
+  img {
+    height: 10rem;
+    width: 18.25rem;
+  }
+}

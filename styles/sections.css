@@ -37,3 +37,15 @@
     }
   }
 }
+#weekly {
+
+  > div {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+  img {
+    height: 10rem;
+    width: 20.5rem;
+  }
+}
