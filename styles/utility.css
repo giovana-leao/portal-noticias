@@ -32,14 +32,19 @@
   display: none;   /* Esconde o resto da frase */
 }
 
-/* DESKTOP (A partir de 768px) */
-@media (min-width: 768px) {
+.mobile-only,
+.desktop-only {
+  font: inherit;
+}
+
+/* Mantém a troca de visibilidade no breakpoint correto */
+@media (min-width: 48em) { /* equivalente a 768px */
   .mobile-only {
-    display: none;   /* Esconde os 3 pontos */
+    display: none;
   }
 
   .desktop-only {
-    display: inline; /* Mostra o resto da frase na mesma linha */
+    display: inline;
   }
 }
 
