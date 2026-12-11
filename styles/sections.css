@@ -83,3 +83,17 @@
     }
   }
 }
+#ai {
+  padding-top: .75rem;
+
+  > div {
+    padding-block: 1.5rem;
+    display: block;
+    
+    article img {
+      width: 5rem;
+      height: 5rem;
+      
+    }
+  }
+}

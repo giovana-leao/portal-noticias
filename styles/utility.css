@@ -19,32 +19,30 @@
 .container {
   --max-width: 22.5rem;
   width: var(--max-width);
-  /* width: min(var(--max-width), 100% - var(--px-base) * 2); */
   margin-inline: auto;
 }
 
-/* MOBILE (Padrão) */
+
 .mobile-only {
-  display: inline; /* Mostra os 3 pontos */
+  display: inline;
+  font: inherit; 
 }
 
 .desktop-only {
-  display: none;   /* Esconde o resto da frase */
+  display: none;
+  font: inherit; 
 }
 
-.mobile-only,
-.desktop-only {
-  font: inherit;
-}
 
-/* Mantém a troca de visibilidade no breakpoint correto */
-@media (min-width: 48em) { /* equivalente a 768px */
+@media (min-width: 80em) {
   .mobile-only {
     display: none;
+    font: inherit;   
   }
 
   .desktop-only {
     display: inline;
+    font: inherit; 
   }
 }
 
@@ -65,6 +63,9 @@
 }
 .gap-1\.5 {
   gap: 1.5rem;
+}
+.gap-2 {
+  gap: 2rem;
 }
 
 .gap-\.5 {
